@@ -1,6 +1,6 @@
 // dixy.js — Dixy 1.0 parser & serializer
 
-const DEFAULT_INDENT = 1;
+const DEFAULT_INDENT = 2;
 
 function measureIndent(line, tabWidth = DEFAULT_INDENT) {
   let indent = 0;
