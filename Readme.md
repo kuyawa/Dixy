@@ -151,6 +151,10 @@ let ok = dixy3.save(file: "test.dix")
 
 This format is intended for data transmission and storage, for mapping objects to text and back, not for text documents where XML is a superior choice.
 
+## Addendum
+
+Added an AI generated JS parser [DixyJS](DixyJS)
+
 Thanks for your time.
 
 \#End

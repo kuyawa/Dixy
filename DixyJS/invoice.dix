@@ -1,0 +1,20 @@
+# Dixy 1.0
+
+invoice:
+    number: 01234
+    date: 2016-12-31
+    amount: 4902.85
+
+    items:
+        0:
+            qty: 1
+            desc: iMac 27” 32GB RAM
+            price: 2950.95
+            total: 2950.95
+        1:
+            qty: 2
+            desc: iPhone 6S 64GB Black
+            price: 975.95
+            total: 1951.90
+
+    notes: Next day delivery
